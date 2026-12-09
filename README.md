@@ -8,6 +8,10 @@
   <em>Give the agent room to think. Keep the human in control.</em>
 </div>
 
+<p align="center">
+  <img src="assets/zero-agentic-hero.svg" alt="ZERO AGENTIC autonomous systems research visual" width="100%"/>
+</p>
+
 ---
 
 ZERO AGENTIC is an independent experimental agent harness inspired by publicly documented design ideas in Microsoft's [FreeHand](https://github.com/microsoft/FreeHand). It is not a fork and does not copy FreeHand's implementation. It explores a compact model-facing interface, explicit context management, resumable sessions and transparent runtime meters.
@@ -42,6 +46,10 @@ pytest
 ```
 
 ## Architecture
+
+<p align="center">
+  <img src="assets/capability-boundary.svg" alt="ZERO AGENTIC default-deny capability boundary" width="100%"/>
+</p>
 
 ```text
 Human / CLI -> Session Manager -> Context Manager

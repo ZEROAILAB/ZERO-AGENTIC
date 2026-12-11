@@ -29,6 +29,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "inspect":
         root = resolve_project_root(args.path)
         paths = inventory(root, max_files=args.max_files, max_depth=args.max_depth)
-        print(json.dumps({"project_root": str(root), "files": paths, "count": len(paths)}, indent=2))
+        payload = {"project_root": str(root), "files": paths, "count": len(paths)}
+        print(json.dumps(payload, indent=2))
         return 0
     return 2

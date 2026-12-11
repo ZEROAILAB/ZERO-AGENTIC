@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="t d">
+<title id="t">ZERO AGENTIC autonomous systems visual</title><desc id="d">A luminous geometric intelligence core connected to orbital tool nodes, representing a governed agent runtime.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060B12"/><stop offset=".55" stop-color="#0B1C2A"/><stop offset="1" stop-color="#102A3A"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#9CF5F0" stop-opacity=".65"/><stop offset=".35" stop-color="#53BFD0" stop-opacity=".22"/><stop offset="1" stop-color="#53BFD0" stop-opacity="0"/></radialGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8BF0E5"/><stop offset="1" stop-color="#789BFF"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#83BBD0" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="520" rx="24" fill="url(#bg)"/><rect width="1600" height="520" rx="24" fill="url(#grid)"/>
+<ellipse cx="1130" cy="255" rx="360" ry="260" fill="url(#glow)" filter="url(#blur)"/>
+<g fill="none" stroke="url(#line)" stroke-opacity=".7">
+ <ellipse cx="1130" cy="255" rx="280" ry="112" transform="rotate(-24 1130 255)" stroke-width="2"/>
+ <ellipse cx="1130" cy="255" rx="280" ry="112" transform="rotate(38 1130 255)" stroke-width="1.5"/>
+ <ellipse cx="1130" cy="255" rx="205" ry="205" stroke-opacity=".22" stroke-dasharray="3 12"/>
+ <path d="M830 255H1430M1130 70V440" stroke-opacity=".18" stroke-dasharray="5 9"/>
+</g>
+<g stroke="#91EDE6" stroke-width="2" fill="#102B3B">
+ <path d="M1130 160L1220 212L1220 316L1130 368L1040 316L1040 212Z" fill="#0C2432" stroke-width="2.5"/>
+ <path d="M1130 184L1198 223L1198 301L1130 340L1062 301L1062 223Z" fill="none" stroke-opacity=".5"/>
+ <path d="M1130 205L1178 232L1178 288L1130 315L1082 288L1082 232Z" fill="#153A4B"/>
+ <circle cx="1130" cy="260" r="38" fill="#7CE6E2" fill-opacity=".18" stroke="#B6FFF4"/>
+ <circle cx="1130" cy="260" r="12" fill="#C5FFF7" stroke="none"/>
+</g>
+<g fill="#B7F7F1" stroke="#7CE6E2" stroke-width="2">
+ <circle cx="885" cy="160" r="8"/><circle cx="1372" cy="155" r="7"/><circle cx="1368" cy="360" r="9"/><circle cx="902" cy="367" r="6"/><circle cx="1130" cy="52" r="5"/>
+</g>
+<g fill="none" stroke="#7BCEDB" stroke-width="1.5" stroke-opacity=".55"><path d="M885 160L960 185L1040 212M1372 155L1295 190L1220 212M1368 360L1290 330L1220 316M902 367L970 335L1040 316M1130 52V110L1130 160"/></g>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#9BDCE4" opacity=".75"><text x="810" y="116" font-size="12" letter-spacing="3">TOOL ROUTING</text><text x="1390" y="140" font-size="12" letter-spacing="3">POLICY GATE</text><text x="1400" y="397" font-size="12" letter-spacing="3">AUDIT STREAM</text><text x="790" y="407" font-size="12" letter-spacing="3">SESSION STATE</text><text x="1147" y="40" font-size="11" letter-spacing="2">MODEL LOOP</text></g>
+<g font-family="ui-sans-serif,system-ui" fill="#F0FAFF"><text x="76" y="122" font-size="17" letter-spacing="5" fill="#82DDE1">ZERO AI LAB  /  AUTONOMOUS SYSTEMS</text><text x="72" y="228" font-size="76" font-weight="700" letter-spacing="-4">ZERO</text><text x="76" y="284" font-size="38" font-weight="500" fill="#A7DDE7">AGENTIC</text><text x="78" y="338" font-size="19" fill="#B6C9D8">A model-directed agent harness.</text><text x="78" y="370" font-size="19" fill="#B6C9D8">A governed runtime. Human control by design.</text><path d="M78 414H430" stroke="#79DDE0" stroke-opacity=".7" stroke-width="2"/><text x="78" y="450" font-size="13" letter-spacing="3" fill="#78BFCB">RESEARCH PROTOTYPE  ·  NEPAL</text></g>
+</svg>
